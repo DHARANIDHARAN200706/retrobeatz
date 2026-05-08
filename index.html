@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinematic Scroll Experience | Image Sequence</title>
+    <meta name="description" content="A premium cinematic scroll animation using an image sequence with smooth scrub-scrubbing effect.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loader -->
+    <div id="loader">
+        <div class="loader-text">Loading Experience</div>
+        <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+        </div>
+    </div>
+
+    <div id="main">
+        <!-- Sticky Canvas -->
+        <div class="canvas-container">
+            <div class="mobile-only welcome-text">Welcome All</div>
+            <canvas id="hero-canvas"></canvas>
+            <div class="overlay"></div>
+            <div class="mobile-only scroll-indicator">
+                <span>Scroll to Explore</span>
+                <div class="mouse"></div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>&copy; 2026 Cinematic Experience. Made by Urwish.</p>
+        </footer>
+    </div>
+
+    <!-- Scripts -->
+    <!-- GSAP & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Lenis for smooth scrolling -->
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+    <!-- Custom Logic -->
+    <script src="script.js"></script>
+</body>
+</html>
